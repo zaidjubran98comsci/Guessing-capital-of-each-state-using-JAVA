@@ -1,0 +1,58 @@
+/**
+*Description: This program stores the states and their capitals in a 2d array
+*Class: Fall - COSC 2436.83742
+*Assignment1: Chapter20vGuessing the Capitals 
+*Date: 07/16/2023
+*@author  Zaid jubran
+
+*/ 
+
+import java.util.*;
+
+public class Guess {
+
+    public static void main(String[] args) {
+        String[][] data = { {"Alabama", "Montgomery"},     {"Montana", "Helena"}
+                , {"Alaska",   "Juneau"}, {"Nebraska",   "Lincoln"},
+                {"Arizona",    "Phoenix"},    {"Nevada", "Carson City"},
+                {"Arkansas",   "Little Rock"},    {"New Hampshire",  "Concord"},
+                {"California", "Sacramento"}, {"New Jersey", "Trenton"}
+                ,{"Colorado",  "Denver"}, {"New Mexico", "Santa Fe"},
+                {"Connecticut",    "Hartford"},   {"New York",   "Albany"},
+                {"Delaware",   "Dover"},  {"North Carolina", "Raleigh"},
+                {"Florida",    "Tallahassee"} ,{"North Dakota",  "Bismarck"},
+                {"Georgia",    "Atlanta"} ,{"Ohio",  "Columbus"},
+                {"Hawaii", "Honolulu"},   {"Oklahoma", "Oklahoma City"},
+                {"Idaho",  "Boise"},  {"Oregon", "Salem"},
+                {"Illinois",   "Springfield"},    {"Pennsylvania",   "Harrisburg"}
+                ,{"Indiana",   "Indianapolis"}    ,{"Rhode Island",  "Providence"}
+                ,{"Iowa",  "Des Moines"}, {"South Carolina",  "Columbia"},
+                {"Kansas", "Topeka"}, {"South Dakota",   "Pierre"},
+                {"Kentucky",   "Frankfort"},  {"Tennessee",  "Nashville"}
+                ,{"Louisiana", "Baton Rouge"},    {"Texas",  "Austin"},
+                {"Maine",  "Augusta"},    {"Uta",    "Salt Lake City"},
+                {"Maryland",   "Annapolis"},  {"Vermont",    "Montpelier"},
+                {"Massachusetts",  "Boston"}, {"Virginia",   "Richmond"},
+                {"Michigan",   "Lansing"},    {"Washington", "Olympia"},
+                {"Minnesota",  "St. Paul"},   {"West Virginia",  "Charleston"},
+                {"Mississippi",    "Jackson"},    {"Wisconsin",  "Madison"},
+                {"Missouri",   "Jefferson City"}, {"Wyoming",    "Cheyenne"}};
+//insert scanner user input
+        
+        
+        
+        Scanner sc = new Scanner(System.in);
+        int i = 0;
+        int count = 0;
+        String capital;
+        while(i < 5) {
+            System.out.println("What is the capital of " +data[i][0]+ ": ");
+            capital = sc.nextLine();
+            System.out.println("The correct answer should be "+data[i][1]);
+            if(capital.equalsIgnoreCase(data[i][1]))
+                count++;
+            i++;
+        }
+        System.out.println("The correct count is "+count);
+    }
+}
